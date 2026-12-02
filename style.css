@@ -44,6 +44,10 @@ p {
     color: black;
 }
 
+form p {
+  color:purple;
+}
+
 h4 {
     color:purple;
       font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
